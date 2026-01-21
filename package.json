@@ -23,7 +23,7 @@
     "cross-env": "^7.0.3",
     "datatables.net-dt": "^1.13.1",
     "jquery": "^3.6.3",
-    "nuxt": "^2.15.7",
+    "nuxt": "^4.2.2",
     "sass": "^1.55.0",
     "swiper": "5.4.5",
     "v-lazy-image": "2.1.1",
